@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="description" content="NovaStream, a portfolio demo by Sabahat Atta. Not a real video platform: use the demo account, everything stays in your browser.">
+  <title>Enter the demo · NovaStream</title>
+  <link rel="icon" href="assets/brand/novastream-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="login" class="auth-page dark">
+  <div class="demo-ribbon" role="note">Portfolio demo by Sabahat Atta · not a real video platform</div>
+  <main class="auth-shell">
+    <section class="auth-card" aria-labelledby="auth-title">
+      <div class="brand brand-large nova-brand"><span class="nova-mark"><span></span></span><span>NovaStream</span></div>
+      <p class="demo-label">PRACTICE PROJECT · NO REAL ACCOUNTS</p>
+      <h1 id="auth-title">Enter the demo</h1>
+      <p class="muted">Browse a made-up video library with fictional creators. Use the demo account below or create a local one.</p>
+      <div class="demo-creds">
+        <strong>Demo account</strong>
+        <span>Email: <code>demo@novastream.test</code></span>
+        <span>Password: <code>demo123</code></span>
+        <button type="button" id="fillDemo" class="link-btn">Fill in the demo details</button>
+      </div>
+      <form id="loginForm" novalidate>
+        <label for="username">Demo email</label>
+        <input id="username" name="username" autocomplete="off" placeholder="demo@novastream.test" required>
+        <label for="password">Demo password</label>
+        <div class="password-wrap">
+          <input id="password" name="password" type="password" autocomplete="off" placeholder="demo123" required>
+          <button type="button" id="togglePassword" class="text-btn">Show</button>
+        </div>
+        <p class="demo-note">Everything stays in this browser. Do not use a real password.</p>
+        <p id="loginError" class="form-error" role="alert"></p>
+        <button class="primary-btn auth-submit" type="submit">Enter the demo</button>
+      </form>
+      <button class="link-btn" id="createDemoAccount" type="button">Create a local demo account</button>
+    </section>
+    <footer class="site-footer auth-footer">
+      <span>© 2026 NovaStream, a portfolio demo by Sabahat Atta</span>
+      <nav aria-label="About this demo"><a href="https://sabahatatta200.github.io/Portfolio/" target="_blank" rel="noopener">Portfolio</a><a href="https://github.com/sabahatatta200/NovaStream" target="_blank" rel="noopener">Source code</a></nav>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
